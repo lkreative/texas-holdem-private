@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Texas Holdem Private</string>
+    <string name="title_activity_main">Texas Holdem Private</string>
+    <string name="package_name">com.privateapp.texasholdem</string>
+    <string name="custom_url_scheme">com.privateapp.texasholdem</string>
+</resources>

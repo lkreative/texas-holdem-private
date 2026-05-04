@@ -1,0 +1,35 @@
+<profile name="external">
+  <aliases>
+    <alias name="${FREESWITCH_DOMAIN}"/>
+  </aliases>
+
+  <gateways/>
+
+  <settings>
+    <param name="sip-ip" value="$${local_ip_v4}"/>
+    <param name="rtp-ip" value="$${local_ip_v4}"/>
+    <param name="ext-sip-ip" value="$${external_sip_ip}"/>
+    <param name="ext-rtp-ip" value="$${external_rtp_ip}"/>
+    <param name="sip-port" value="${FREESWITCH_SIP_TLS_PORT}"/>
+    <param name="tls" value="true"/>
+    <param name="tls-only" value="true"/>
+    <param name="tls-bind-params" value="transport=tls"/>
+    <param name="inbound-codec-prefs" value="opus,PCMU,PCMA"/>
+    <param name="outbound-codec-prefs" value="opus,PCMU,PCMA"/>
+    <param name="apply-inbound-acl" value="domains"/>
+    <param name="context" value="default"/>
+    <param name="auth-calls" value="true"/>
+    <param name="rtp-timeout-sec" value="300"/>
+    <param name="rtp-hold-timeout-sec" value="1800"/>
+    <param name="disable-register" value="false"/>
+    <param name="inbound-late-negotiation" value="true"/>
+    <param name="inbound-proxy-media" value="true"/>
+    <param name="inbound-zrtp-passthru" value="false"/>
+    <param name="tls-cert-dir" value="/etc/freeswitch/tls"/>
+    <param name="tls-version" value="tlsv1.2"/>
+  </settings>
+
+  <domains>
+    <domain name="all" alias="true" parse="false"/>
+  </domains>
+</profile>
